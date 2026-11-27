@@ -1,10 +1,13 @@
 Tools I used
-I used Claude (Sonnet 5.5) to build GPACalculator.java. Claude wrote essentially all of the code in the file. I pulled the code from GitHub in Windows PowerShell 5.1, compiled it with javac, ran it with java, and tested it with sample courses.
+
+I used Claude (Sonnet 5.5) to build GPACalculator.java. Claude wrote essentially all of the code in the file. I pulled the code from GitHub in Windows PowerShell 5.1, compiled it with javac, ran it with java, and tested it with sample courses. I also used Gemini AI to enhance my writing and communicate my reports.
 
 What it got right
+
 In my test run, the GPA math worked out. For Calculus (4.0 credits, A), Programming (3.0 credits, B+), Macro (3.0 credits, C-), Jour (3.0 credits, A), and CS (1.0 credit, A), the total was 47.0 grade points across 14.0 credits, giving 3.36. When I typed A for Jour credit hours, the program caught it and asked for a number like 3 or 4. Typing done also ended the loop and printed the summary.
 
 What it got wrong
+
 Failure 1: Lowercase letter grades treated as invalid
 What I asked for: I asked for a GPA calculator that accepts normal letter grades like A, B+, and C-.
 
@@ -28,6 +31,7 @@ How I figured out it was wrong: I entered 0 credits in a test run and checked wh
 How I fixed it: I added a check requiring credit hours to be greater than 0 and guarded against zero total credits before dividing.
 
 What I had to understand myself
+
 At first I ran javac and java in C:\Users\Eva where GPACalculator.java was not there yet, and I pasted a prompt line into PowerShell and hit errors like ClassNotFoundException and Credit : The term 'Credit' is not recognized. I had to understand that I needed to cd $HOME\GPA-calculator, run git pull to get the file, and run javac and java inside that folder. I also had to check the math and edge cases myself instead of assuming the program was right just because it ran.
 
 What I'd do differently
